@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("background2.png");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    position-area: relative;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.logo {
+    font-family: courier, monospace;
+    font-size: 30px;
+    font-weight: 1000;
+    line-height: 1.05;
+    color: #00d0ff;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    cursor: pointer;  
+    position: center;
+    bottom: 20px;
+    padding: 10px;
+
+}
+
+nav ul{
+    flex: 1;
+    list-style: none;
+    position: absolute;
+    top: 1px;
+    right: 20px;
+}
+
+nav ul li{
+    margin: 1px 5px;
+    list-style: none;
+    padding-top: 15px;
+    text-align: center;
+}
+
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #00ddff;
+    border-bottom: 2px solid #00ddff;
+}
+
+.glass-box {
+width: 100%;
+max-width: 900px;
+min-height: 650px;
+padding: 40px;
+border-radius: 18px;
+background: rgba(24, 26, 30, 0.55);
+backdrop-filter: blur(3px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.25);
+box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+position: center;
+top: 100px;
+position: absolute;
+
+}
+
+.glass-text {
+    font-size: 25px;
+    color: rgba(255, 255, 255, 0.889);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.glass-subtext {
+    font-size: 16px;
+    color: rgba(179, 255, 254, 0.76);
+    text-align: center;
+    position: relative;
+    top: 100px;
+}
+
+.glass-subtext1 {
+    font-size: 16px;
+    color: rgba(179, 255, 254, 0.76);
+    text-align: center;
+    position: relative;
+    top: 120px;
+}
+
+.nav1 ul li{
+    margin: 1px 5px;
+    padding-top: 15px;
+    text-align: center;
+    text-color: rgb(255, 255, 255);
+    list-style: none;
+    
+}
+
+.bullet1{
+    color: rgb(255, 255, 255);
+    list-style: disc;
+    position: relative;
+    left: 220px;
+    top: 20px;
+}
+
+.bullet2{
+    color: rgb(255, 255, 255);
+    list-style: disc;
+    position: absolute;
+    left: 200px;
+    top: 150px;
+}
+
+.bullet3{
+    color: rgb(255, 255, 255);
+    list-style: disc;
+    position: absolute;
+    left: 200px;
+    top: 300px;
+}
+
+.bullet4{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    left: 1px;
+    top: 400px;
+    text-align: center;
+    padding: 50px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

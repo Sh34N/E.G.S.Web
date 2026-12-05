@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("background2.png");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    position-area: relative;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.logo {
+    font-family: courier, monospace;
+    font-size: 30px;
+    font-weight: 1000;
+    line-height: 1.05;
+    color: #00d0ff;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    cursor: pointer;  
+    position: center;
+    bottom: 20px;
+    padding: 10px;
+
+}
+
+nav ul{
+    flex: 1;
+    list-style: none;
+    position: absolute;
+    top: 1px;
+    right: 20px;
+}
+
+nav ul li{
+    margin: 1px 5px;
+    list-style: none;
+    padding-top: 15px;
+    text-align: center;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #00ddff;
+    border-bottom: 2px solid #00ddff;
+}
+
+.glass-box {
+width: 100%;
+max-width: 1100px;
+min-height: 1200px;
+padding: 40px;
+border-radius: 50px;
+background: rgba(24, 26, 30, 0.55);
+backdrop-filter: blur(3px);
+border: 1px solid rgba(255, 255, 255, 0.25);
+box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+position: center;
+top: 100px;
+position: absolute;
+
+}
+
+.glass-text {
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.glass-subtext {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 110px;
+    left: 600px;
+    text-align: center;
+    padding-right: 15px;
+    
+}
+
+.glass-subtext1 {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 150px;
+    left: 400px;
+    text-align: center;
+    padding-right: 15px;
+}
+
+.glass-subtext2 {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 250px;
+    left: 400px;
+    text-align: center;
+    padding-right: 15px;
+}
+
+.glass-subtext3 {
+    font-size: 16px;
+    color: rgb(250, 250, 250);
+    position: absolute;
+    top: 350px;
+    left: 400px;
+    text-align: center;
+    padding-right: 15px;
+}
+
+.background-image {
+    position: absolute;
+    top: 150px;
+    left: 15px;
+    max-width: 370px;
+    max-height: 370px;
+}
+
+.background-image1 {
+    position: absolute;
+    top: 510px;
+    left: 235px;
+    max-width: 650px;
+    max-height: 500px;
+}
+
+.glass-subtext4 {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    bottom: 180px;
+    left: 15px;
+    text-align: center;
+    padding-right: 15px;
+
+
+
+
+
+
+
+
+
+
+
